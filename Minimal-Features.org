@@ -1,7 +1,0 @@
-* So - Org mode does not include any of the features?
-
-** There wasn't any updating of time values
-
-* The most there was, was points (with the dash)
-
-https://github.com/CombinedArmsCD/cbapi-clj.wiki.git
