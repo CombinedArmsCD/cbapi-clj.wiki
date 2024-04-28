@@ -1,7 +1,1 @@
 Welcome to the cbapi-clj wiki!
-
-Currently, the project is awaiting time to work on it, though bones for the structure have been built elsewhere.
-
-** Testing org mode capability [/]
-- [ ] This should be a zero count
-- [x] This should count as one
